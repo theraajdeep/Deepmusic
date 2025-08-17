@@ -1,0 +1,10 @@
+artist-website/
+ ┣ app/
+ ┃ ┣ page.js
+ ┃ ┗ globals.css
+ ┣ public/
+ ┃ ┗ (images daalna chaho to)
+ ┣ package.json
+ ┣ tailwind.config.js
+ ┣ postcss.config.js
+ ┗ next.config.js
